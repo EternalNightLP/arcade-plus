@@ -1,0 +1,18 @@
+{
+  "name": "arcade-plus",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "seed": "node scripts/seed_firestore.js"
+  },
+  "dependencies": {
+    "next": "13.5.8",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "firebase": "10.16.0",
+    "firebase-admin": "11.10.0",
+    "tailwindcss": "3.5.2"
+  }
+}

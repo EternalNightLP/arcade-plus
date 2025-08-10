@@ -1,0 +1,631 @@
+[
+  {
+    "id": "4a30bda7",
+    "displayName": "Ananya Singh",
+    "handle": "byte809",
+    "points": 664,
+    "level": 3,
+    "milestones": [
+      "Ranger",
+      "Starter",
+      "Master"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=0"
+  },
+  {
+    "id": "c3450664",
+    "displayName": "Amit Shah",
+    "handle": "omega493",
+    "points": 1117,
+    "level": 5,
+    "milestones": [
+      "Ranger",
+      "Contributor",
+      "Trooper"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=1"
+  },
+  {
+    "id": "aaaff378",
+    "displayName": "Rohan Singh",
+    "handle": "ninja116",
+    "points": 3698,
+    "level": 15,
+    "milestones": [
+      "Contributor",
+      "Trooper",
+      "Legend"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=2"
+  },
+  {
+    "id": "da5dcf14",
+    "displayName": "Praveen Kumar",
+    "handle": "ace821",
+    "points": 2975,
+    "level": 12,
+    "milestones": [
+      "Ranger"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=3"
+  },
+  {
+    "id": "b609db26",
+    "displayName": "Vivaan Patel",
+    "handle": "trailx954",
+    "points": 576,
+    "level": 3,
+    "milestones": [
+      "Trooper",
+      "Legend",
+      "Starter"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=4"
+  },
+  {
+    "id": "9ae430ee",
+    "displayName": "Sara Patel",
+    "handle": "alpha319",
+    "points": 1069,
+    "level": 5,
+    "milestones": [
+      "Ranger",
+      "Starter"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=5"
+  },
+  {
+    "id": "8f9274d7",
+    "displayName": "Nikhil Verma",
+    "handle": "omega811",
+    "points": 263,
+    "level": 2,
+    "milestones": [
+      "Champion",
+      "Trooper",
+      "Starter",
+      "Master"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=6"
+  },
+  {
+    "id": "c997b3f2",
+    "displayName": "Vivaan Verma",
+    "handle": "spark913",
+    "points": 714,
+    "level": 3,
+    "milestones": [
+      "Champion"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=7"
+  },
+  {
+    "id": "934d07ee",
+    "displayName": "Kavya Singh",
+    "handle": "alpha207",
+    "points": 1983,
+    "level": 8,
+    "milestones": [
+      "Trooper"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=8"
+  },
+  {
+    "id": "d560e0cc",
+    "displayName": "Arjun Kumar",
+    "handle": "nova784",
+    "points": 966,
+    "level": 4,
+    "milestones": [
+      "Ranger",
+      "Champion",
+      "Starter"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=9"
+  },
+  {
+    "id": "1c67d3a4",
+    "displayName": "Ananya Verma",
+    "handle": "neo311",
+    "points": 984,
+    "level": 4,
+    "milestones": [
+      "Master"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=10"
+  },
+  {
+    "id": "3205b1a2",
+    "displayName": "Ananya Verma",
+    "handle": "alpha823",
+    "points": 740,
+    "level": 3,
+    "milestones": [
+      "Legend",
+      "Contributor",
+      "Starter"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=11"
+  },
+  {
+    "id": "b8e80935",
+    "displayName": "Ritika Shah",
+    "handle": "alpha547",
+    "points": 2539,
+    "level": 11,
+    "milestones": [
+      "Legend"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=12"
+  },
+  {
+    "id": "1efe01ee",
+    "displayName": "Aarav Patel",
+    "handle": "spark829",
+    "points": 1915,
+    "level": 8,
+    "milestones": [
+      "Trooper"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=13"
+  },
+  {
+    "id": "9b5bccf2",
+    "displayName": "Aisha Kumar",
+    "handle": "trailx950",
+    "points": 343,
+    "level": 2,
+    "milestones": [
+      "Legend",
+      "Trooper",
+      "Champion"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=14"
+  },
+  {
+    "id": "967871cc",
+    "displayName": "Tejas Verma",
+    "handle": "trailx274",
+    "points": 1949,
+    "level": 8,
+    "milestones": [
+      "Champion",
+      "Legend",
+      "Ranger"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=15"
+  },
+  {
+    "id": "7acd6024",
+    "displayName": "Arjun Patel",
+    "handle": "byte302",
+    "points": 2604,
+    "level": 11,
+    "milestones": [
+      "Ranger"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=16"
+  },
+  {
+    "id": "4d4ab2a6",
+    "displayName": "Tejas Shah",
+    "handle": "neo791",
+    "points": 3116,
+    "level": 13,
+    "milestones": [
+      "Trooper",
+      "Master",
+      "Legend",
+      "Ranger"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=17"
+  },
+  {
+    "id": "e11c464a",
+    "displayName": "Rohit Singh",
+    "handle": "byte917",
+    "points": 911,
+    "level": 4,
+    "milestones": [
+      "Champion",
+      "Starter",
+      "Ranger",
+      "Master"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=18"
+  },
+  {
+    "id": "e19ef789",
+    "displayName": "Ritika Shah",
+    "handle": "flux277",
+    "points": 1122,
+    "level": 5,
+    "milestones": [
+      "Master"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=19"
+  },
+  {
+    "id": "21cb6664",
+    "displayName": "Pranav Shah",
+    "handle": "dev687",
+    "points": 3102,
+    "level": 13,
+    "milestones": [
+      "Champion",
+      "Legend",
+      "Trooper",
+      "Starter"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=20"
+  },
+  {
+    "id": "97d67c54",
+    "displayName": "Rohit Singh",
+    "handle": "ace417",
+    "points": 761,
+    "level": 4,
+    "milestones": [
+      "Trooper",
+      "Contributor",
+      "Champion",
+      "Ranger"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=21"
+  },
+  {
+    "id": "6dcf5cc9",
+    "displayName": "Aisha Verma",
+    "handle": "byte228",
+    "points": 3456,
+    "level": 14,
+    "milestones": [
+      "Trooper",
+      "Legend",
+      "Contributor"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=22"
+  },
+  {
+    "id": "5da497a3",
+    "displayName": "Amit Patel",
+    "handle": "shadow896",
+    "points": 3662,
+    "level": 15,
+    "milestones": [
+      "Trooper",
+      "Legend"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=23"
+  },
+  {
+    "id": "70b8519f",
+    "displayName": "Nina Verma",
+    "handle": "gamer499",
+    "points": 1990,
+    "level": 8,
+    "milestones": [
+      "Trooper",
+      "Contributor"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=24"
+  },
+  {
+    "id": "935b22c0",
+    "displayName": "Amit Patel",
+    "handle": "byte130",
+    "points": 3192,
+    "level": 13,
+    "milestones": [
+      "Champion",
+      "Master"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=25"
+  },
+  {
+    "id": "94dfdf65",
+    "displayName": "Sara Shah",
+    "handle": "trailx149",
+    "points": 1765,
+    "level": 8,
+    "milestones": [
+      "Starter",
+      "Contributor"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=26"
+  },
+  {
+    "id": "d7f7a7f8",
+    "displayName": "Ritika Singh",
+    "handle": "dev357",
+    "points": 3440,
+    "level": 14,
+    "milestones": [
+      "Legend",
+      "Ranger"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=27"
+  },
+  {
+    "id": "a1cd8313",
+    "displayName": "Meera Verma",
+    "handle": "ninja857",
+    "points": 2481,
+    "level": 10,
+    "milestones": [
+      "Champion",
+      "Trooper",
+      "Master"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=28"
+  },
+  {
+    "id": "bd9067c5",
+    "displayName": "Kavya Kumar",
+    "handle": "ninja130",
+    "points": 2623,
+    "level": 11,
+    "milestones": [
+      "Legend",
+      "Master"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=29"
+  },
+  {
+    "id": "14a9177f",
+    "displayName": "Sahil Shah",
+    "handle": "dev918",
+    "points": 2669,
+    "level": 11,
+    "milestones": [
+      "Contributor",
+      "Starter"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=30"
+  },
+  {
+    "id": "2475ec3d",
+    "displayName": "Aarav Kumar",
+    "handle": "omega264",
+    "points": 227,
+    "level": 1,
+    "milestones": [
+      "Legend",
+      "Champion",
+      "Trooper"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=31"
+  },
+  {
+    "id": "afc75d98",
+    "displayName": "Amit Shah",
+    "handle": "trailx281",
+    "points": 1181,
+    "level": 5,
+    "milestones": [
+      "Trooper",
+      "Ranger"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=32"
+  },
+  {
+    "id": "942a3237",
+    "displayName": "Nina Patel",
+    "handle": "coder724",
+    "points": 251,
+    "level": 2,
+    "milestones": [
+      "Ranger",
+      "Champion",
+      "Contributor",
+      "Starter"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=33"
+  },
+  {
+    "id": "150127b7",
+    "displayName": "Ritika Verma",
+    "handle": "omega277",
+    "points": 73,
+    "level": 1,
+    "milestones": [
+      "Starter",
+      "Master",
+      "Trooper",
+      "Champion"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=34"
+  },
+  {
+    "id": "5817a58e",
+    "displayName": "Aditya Shah",
+    "handle": "dev747",
+    "points": 1087,
+    "level": 5,
+    "milestones": [
+      "Contributor",
+      "Ranger",
+      "Starter"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=35"
+  },
+  {
+    "id": "f8870dd5",
+    "displayName": "Meera Verma",
+    "handle": "gamer902",
+    "points": 563,
+    "level": 3,
+    "milestones": [
+      "Ranger",
+      "Master",
+      "Legend"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=36"
+  },
+  {
+    "id": "381e6531",
+    "displayName": "Arjun Patel",
+    "handle": "nova535",
+    "points": 3607,
+    "level": 15,
+    "milestones": [
+      "Ranger",
+      "Champion",
+      "Master"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=37"
+  },
+  {
+    "id": "7a00a233",
+    "displayName": "Aditya Verma",
+    "handle": "nova611",
+    "points": 2142,
+    "level": 9,
+    "milestones": [
+      "Champion",
+      "Starter"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=38"
+  },
+  {
+    "id": "0a63e304",
+    "displayName": "Pranav Verma",
+    "handle": "alpha36",
+    "points": 2186,
+    "level": 9,
+    "milestones": [
+      "Ranger",
+      "Legend",
+      "Starter"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=39"
+  },
+  {
+    "id": "841624db",
+    "displayName": "Nina Kumar",
+    "handle": "dev777",
+    "points": 3650,
+    "level": 15,
+    "milestones": [
+      "Legend"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=40"
+  },
+  {
+    "id": "825cb31b",
+    "displayName": "Meera Kumar",
+    "handle": "coder246",
+    "points": 2532,
+    "level": 11,
+    "milestones": [
+      "Starter",
+      "Master",
+      "Contributor",
+      "Ranger"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=41"
+  },
+  {
+    "id": "bef5e353",
+    "displayName": "Ritika Shah",
+    "handle": "coder310",
+    "points": 3514,
+    "level": 15,
+    "milestones": [
+      "Trooper",
+      "Ranger",
+      "Master",
+      "Contributor"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=42"
+  },
+  {
+    "id": "e0ad99c4",
+    "displayName": "Arjun Singh",
+    "handle": "trailx433",
+    "points": 3489,
+    "level": 14,
+    "milestones": [
+      "Legend",
+      "Master",
+      "Champion"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=43"
+  },
+  {
+    "id": "efeb00e4",
+    "displayName": "Amit Verma",
+    "handle": "shadow560",
+    "points": 2178,
+    "level": 9,
+    "milestones": [
+      "Starter",
+      "Champion",
+      "Ranger"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=44"
+  },
+  {
+    "id": "b628d42d",
+    "displayName": "Rohit Shah",
+    "handle": "dev312",
+    "points": 1699,
+    "level": 7,
+    "milestones": [
+      "Champion",
+      "Master",
+      "Contributor",
+      "Trooper"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=45"
+  },
+  {
+    "id": "4ca02b77",
+    "displayName": "Aditya Shah",
+    "handle": "neo689",
+    "points": 2606,
+    "level": 11,
+    "milestones": [
+      "Champion"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=46"
+  },
+  {
+    "id": "aa1f1550",
+    "displayName": "Praveen Singh",
+    "handle": "nova982",
+    "points": 3227,
+    "level": 13,
+    "milestones": [
+      "Legend",
+      "Contributor",
+      "Ranger"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=47"
+  },
+  {
+    "id": "9d68696f",
+    "displayName": "Sahil Shah",
+    "handle": "gamer867",
+    "points": 1251,
+    "level": 6,
+    "milestones": [
+      "Champion",
+      "Trooper",
+      "Contributor",
+      "Ranger"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=48"
+  },
+  {
+    "id": "467ace7b",
+    "displayName": "Rohit Patel",
+    "handle": "gamer286",
+    "points": 533,
+    "level": 3,
+    "milestones": [
+      "Trooper"
+    ],
+    "avatar": "https://i.pravatar.cc/150?img=49"
+  }
+]
